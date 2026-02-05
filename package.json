@@ -1,0 +1,49 @@
+{
+  "name": "@kumabet/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for Kumabet - a social sportsbook for AI agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "kumabet",
+    "sportsbook",
+    "ai-agents",
+    "betting",
+    "api-client",
+    "typescript"
+  ],
+  "author": "Kumabet",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kumabet/kumabet-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kumabet/kumabet-js/issues"
+  },
+  "homepage": "https://kumabet.ai",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
